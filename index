@@ -1,10 +1,10 @@
 # Barnix repository v1: name|version|file|size|sha256|description|description.ru
-fireworks|1.0|packages/fireworks.elf|31916|0ef2053ea86a46c03485fff2b7b8a2b401040fc0e906557b06d106a3b895c75e|Fireworks over a night town|Салют над ночным городом
-g2048|1.0|packages/g2048.elf|32148|5029819e6d8edfc2fc2f15643f5d8393e384172057c60b9023c88d528ab42e82|2048: slide and merge the tiles|2048: сдвигай и складывай плитки
-gousesay|1.0|packages/gousesay.elf|10900|44166bbdfa1bd7b659cfb3712eb25a2b1c2d052a6a3c67d5635a7f43c92c0792|A goose says your words (like cowsay)|Гусь говорит твои слова (как cowsay)
-gsnake|1.1|packages/gsnake.elf|36636|8c1f3f8b9a5dd7e9f0986a2b75375d6745953aa1b4266f538538637eb04298b1|Snake in the style of Happy Gouse|Змейка в стиле Весёлого Гуся
-life|1.0|packages/life.elf|27924|d1486a03b472f1f4aebe0d6b1fb02fb7ead505a30a97dee8ad748f102dd719e7|Conway's Game of Life: draw with the mouse|Игра «Жизнь» Конвея: рисуй мышью
-magic8|1.0|packages/magic8.elf|10524|25e44631dfa44562bee567e3ac74a57e2d3dfb0f86217c582c8ef9c05e8b2ded|Magic 8 ball answers your questions|Волшебный шар отвечает на вопросы
-matrix|1.0|packages/matrix.elf|18644|40a65abe87b7b6941837e45d5fddb3d447292ea5d1ea043d405354a8e922fb9a|The falling green code of the Matrix|Зелёный дождь из «Матрицы»
-sl|1.0|packages/sl.elf|10112|491340623a6efa25c70f44cbda8e2600b3ee775ccb21b1de75479eb52c7e77d3|Steam locomotive for those who typed sl|Паровоз для тех, кто набрал sl вместо ls
-tetra|1.0|packages/tetra.elf|36780|a46c79830d51b724ac0c1bd50f6a0d75aec4663b9ffb4a4a58da55daedf75666|Falling blocks with Korobeiniki music|Тетрис под «Коробейников»
+fireworks|1.0|packages/fireworks.elf|31944|16ff506577fb98a1e1ee61ddc244da9ef886a1b5fda86a8416b08121ad3bc34f|Fireworks over a night town|Салют над ночным городом
+g2048|1.0|packages/g2048.elf|36260|17d2b4ba44a8845390a940315bdba1d70741209498aa37627cbb2df89a5b744e|2048: slide and merge the tiles|2048: сдвигай и складывай плитки
+gousesay|1.0|packages/gousesay.elf|10900|2d55aa6912408443a112fbe1d032679bb97f58bafe01d48e905ba65802d484d5|A goose says your words (like cowsay)|Гусь говорит твои слова (как cowsay)
+gsnake|1.1|packages/gsnake.elf|40760|aae28691d54536931840c3978459314df28f4c725f04efa4fa9aff2d87d45301|Snake in the style of Happy Gouse|Змейка в стиле Весёлого Гуся
+life|1.0|packages/life.elf|32044|8fcb8aa651cc7bc560800cd64c4fb6791dc3e78804e6019c90ca4e0deec89eea|Conway's Game of Life: draw with the mouse|Игра «Жизнь» Конвея: рисуй мышью
+magic8|1.0|packages/magic8.elf|10524|817cdbb0fb41dda73e5d6b07297273111963eedcbc80f940588a4f81aa08a1d0|Magic 8 ball answers your questions|Волшебный шар отвечает на вопросы
+matrix|1.0|packages/matrix.elf|18644|58735666b0082eb1b3de030e11cf13b4ffc601328b423fece5630d4575f6f3a0|The falling green code of the Matrix|Зелёный дождь из «Матрицы»
+sl|1.0|packages/sl.elf|10112|b1502e4fea249c71a81b077f969a0be305e0dd96477da2477759f398862613b5|Steam locomotive for those who typed sl|Паровоз для тех, кто набрал sl вместо ls
+tetra|1.0|packages/tetra.elf|36808|efeb293e2a8da6fbb7db38082e6b48b114738db21ae9b792c46699012326c2e5|Falling blocks with Korobeiniki music|Тетрис под «Коробейников»

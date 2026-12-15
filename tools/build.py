@@ -12,6 +12,9 @@ index2 (brm 2): the same, then CATEGORY|FLAGS|INSTALLED_KIB|FILES; system packag
 
 GCC comes from ~/Barnix/live-ext2-gcc.img (BARNIX_GCC_IMAGE=... for another);
 without it the GCC package published last time stays.
+
+Linux programs: linux/apps.txt names Debian i386 packages; they and their
+libraries become packages/linux/*.bpz (~/Barnix/scripts/debian_packages.py).
 """
 import hashlib
 import os
@@ -79,6 +82,19 @@ def main():
         old = ROOT / 'index2'
         if old.exists():
             lines2 += [l for l in old.read_text(encoding='utf-8').splitlines() if '|packages/system/' in l]
+    # Linux programs from Debian, with their libraries
+    apps_list = ROOT / 'linux/apps.txt'
+    if apps_list.exists() and (BARNIX / 'scripts/debian_packages.py').exists():
+        sys.path.insert(0, str(BARNIX / 'scripts'))
+        from debian_packages import build_repository as build_linux
+        apps = {}
+        for row in apps_list.read_text(encoding='utf-8').splitlines():
+            if row.strip() and not row.startswith('#'):
+                name, category, russian = row.split('|', 2)
+                apps[name.strip()] = (category.strip(), russian.strip())
+        commands = {p.name for p in (BARNIX / 'apps/bin').iterdir()} | {p.stem for p in BARNIX.glob('apps/*.elf')}
+        print('Linux programs from Debian:', ', '.join(apps))
+        lines2 += build_linux(ROOT, apps, commands)
     (ROOT / 'index2').write_text('\n'.join(lines2) + '\n', encoding='utf-8')
     print(f'index2: {len(lines2) - 1} packages')
 

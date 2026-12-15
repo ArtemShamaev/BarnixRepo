@@ -1,0 +1,11 @@
+# Linux programs from Debian 13 (i386) that brm offers. Their libraries
+# come along as packages of the category libs (hidden in BarnStore).
+# name|category|description in Russian
+fish|system|Fish: дружелюбная командная оболочка с подсказками и цветами
+bash|system|Bash: командная оболочка GNU, как в Linux
+nano|apps|Nano: простой текстовый редактор в терминале
+htop|system|htop: процессы и загрузка процессора
+tree|system|tree: дерево папок
+less|system|less: просмотр длинного текста по страницам
+bc|devel|bc: калькулятор с произвольной точностью
+jq|devel|jq: обработка JSON
